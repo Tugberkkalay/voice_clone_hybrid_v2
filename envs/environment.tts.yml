@@ -1,0 +1,29 @@
+name: voiceclone-tts
+channels:
+  - defaults
+  - conda-forge
+
+dependencies:
+  - python=3.10
+  - pip
+  - ffmpeg
+  - libsndfile
+  - sox
+  - numpy
+  - scipy
+  - uvicorn
+
+  - pip:
+      # Temel deep learning stack
+      - torch==2.3.0
+      - torchaudio==2.3.0
+
+      # Coqui TTS (XTTS v2 bu paketin içinde)
+      - "coqui-tts[all]"
+
+      # API & yardımcılar
+      - fastapi
+      - soundfile
+      - librosa
+      - pyyaml
+      - rich

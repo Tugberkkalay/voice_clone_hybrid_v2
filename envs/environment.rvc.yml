@@ -1,0 +1,29 @@
+name: voiceclone-rvc
+channels:
+  - defaults
+  - conda-forge
+
+dependencies:
+  - python=3.10
+  - pip
+  - ffmpeg
+  - libsndfile
+  - sox
+  - numpy
+  - scipy
+
+  - pip:
+      # Temel deep learning stack
+      - torch==2.3.0
+      - torchaudio==2.3.0
+
+      # Ses ve sinyal işleri
+      - soundfile
+      - librosa
+      - numba
+      - tqdm
+
+      # RVC core tarafında işimize yarayacaklar
+      - faiss-cpu
+      - pyyaml
+      - rich
